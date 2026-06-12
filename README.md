@@ -271,8 +271,8 @@ streamlit run app/app.py
 
 **Your Name**
 
-- GitHub: https://github.com/your-username
-- LinkedIn: https://linkedin.com/in/your-profile
+- GitHub: https://github.com/Naveenacj78
+- LinkedIn: https://www.linkedin.com/in/naveena-c-j-6a55252a5
 
 ---
 
